@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+# 84 MB, diunduh sendiri (lihat README)
+data/aclImdb_v1.tar.gz
+data/aclImdb/
+cache/
